@@ -5,6 +5,6 @@
 [tools]
 go = "1.27.5"
 tilt = "0.37.3"
-helm = "4.1.4"
+helm = "4.3.3"
 kubectl = "1.36.0"
 grpcurl = "1.9.4"
